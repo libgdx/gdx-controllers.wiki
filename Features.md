@@ -22,6 +22,7 @@ This table gives you a quick overview which features the different platform impl
 * Vibration is supported on Chrome
 * Player index is not supported
 * `getAxisCount()` and `getButtonMin/Max()` return real controller values.
+* Controllers won't get reported before a button is pressed.
 
 ### iOS
 * Game controllers are guaranteed to have the input mapping returned by `getMapping()`. Only a few controllers are supported: MFi controllers, PS4 and Xbox One (since iOS 13) as well as iCade-compatible controllers (if enabled)
