@@ -103,9 +103,6 @@ If your game supports gamepads, make sure to handle device disconnects and conne
 ## Tests & Demos
 A test project is included with this library.
 
-#### Proguard settings ####
--keep class com.badlogic.gdx.controllers.android.AndroidControllers { *; }
-
 ## Other features
 
 See [Features](Features) page to check platform compatibility with other provided features.
