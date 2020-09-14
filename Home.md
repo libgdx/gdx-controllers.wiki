@@ -73,7 +73,7 @@ You might have noticed that some of the listener methods return a boolean. This 
 All listener methods will be called on the rendering thread, just like in case of a normal InputProcessor.
 
 # Mappings and Codes
-Button and axis codes are not standardized in general, but attempts are made to deal with that. You can get a platform-specific standard mapping by calling `getMapping()`. These mappings are, depending of the platform, either guaranteed or correct in most cases only - see [Features](Features).
+Button and axis codes are not standardized in general, but attempts are made to deal with that. You can get a platform-specific standard mapping by calling `getMapping()`. These mappings are, depending of the platform, either guaranteed - or only correct in most cases. See [Features](Features) for more information. If the mappings are not guaranteed, you should be prepared that mappings might slightly differ, and that it might even happen that a single button press raises more than just one listener event.
 
 So we have two options when dealing with controllers:
 
@@ -90,7 +90,9 @@ And you can query the state of the x-axis of the left analogue stick with
 
      controller.getAxis(controller.getMapping().axisLeftX));
 
-However, you will get into trouble if the connected controller does not provide a left analogue stick, e.g. the iBuffalo Classic. This controller only has a D-Pad, and this D-Pad is mapped on left stick on some platforms, on some not. Some users may have a analogue stick, but would prefer to play on the D-Pad. That's why a configurable button mapping is the only solution safe for all users.
+However, you will get into trouble if you are on a platform that doesn't guarantee correct mappings, or if the connected controller does not provide some features like analogue sticks. For example the iBuffalo Classic has has a D-Pad only, and this D-Pad is mapped on left stick on some platforms, on some it is reported as D-Pad buttons. 
+
+On the contrary, some users might have a analogue stick, but would prefer to play your game on the D-Pad. That's why even with guaranteed mappings, a configurable button mapping is the only solution safe for all users.
 
 ## Configurable button mappings
 In the end its best to let the user decide how he wants to use the gamepad with your game. Writing a simple config dialog that runs through actions and asks the user to press a button is easy to do. You can then save those mappings to a file, in combination with the controller name, and reload and reuse them for the next session of that user.
