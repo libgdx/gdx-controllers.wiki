@@ -5,7 +5,8 @@ To enable iCade controller support, add the following line in your `IOSLauncher`
     GdxGame game = new GdxGame() {
         @Override
         public void create() {
-            IosControllerManager.initializeIosControllers();
+            UIViewController uiViewController = ((IOSApplication) Gdx.app).getUIViewController();
+            IosControllerManager.enableICade(uiViewController, Selector.register("keyPress:"));
             super.create();
         }
     }
@@ -41,4 +42,5 @@ and inject it in your `IOSLauncher`'s `createApplication()` method:
 
 Prior to 1.9.10, that's not possible.
 
-That's a lot of effort, but you'll have a unique selling point for your game that will, on the other hand, become less and less important in the future after iOS 13 and up have got a serious native game controller support.
+That's a lot of effort, but you'll have a unique selling point for your game (that you are not allowed to list on the App Store). 
+On the other hand, this feature mught become less and less important in the future after iOS 13 and up have got a serious native game controller support.
