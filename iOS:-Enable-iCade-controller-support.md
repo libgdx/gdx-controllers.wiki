@@ -43,4 +43,4 @@ and inject it in your `IOSLauncher`'s `createApplication()` method:
 Prior to 1.9.10, that's not possible.
 
 That's a lot of effort, but you'll have a unique selling point for your game (that you are not allowed to list on the App Store). 
-On the other hand, this feature mught become less and less important in the future after iOS 13 and up have got a serious native game controller support.
+On the other hand, this feature might become less and less important in the future after iOS 13 and up have got a serious native game controller support.
