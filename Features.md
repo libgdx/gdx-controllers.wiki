@@ -1,5 +1,6 @@
 ## Feature overview
-This table gives you a quick overview which features the different platform implementations provide and which are supported by this library's implementations.
+This table gives you a quick overview which features the different platform implementations provide and which are supported by this library's platform implementations.
+Read and understand the [main documentation page](https://github.com/libgdx/gdx-controllers/wiki) first.
 
 ### Android
 
