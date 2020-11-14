@@ -27,6 +27,6 @@ Read and understand the [main documentation page](https://github.com/libgdx/gdx-
 
 ### iOS
 * Game controllers are guaranteed to have the input mapping returned by `getMapping()`. Only a few controllers are supported: MFi controllers, PS4 and Xbox One (since iOS 13) as well as iCade-compatible controllers (if enabled)
-* Vibration is not supported by operating system yet, will come with iOS 14
+* Vibration is supported on iOS 14 up
 * Player index is supported, if the controller supports it
 * `getAxisCount()` and `getButtonMin/Max()` return real controller values (except for iCade controllers)
