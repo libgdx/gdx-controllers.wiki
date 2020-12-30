@@ -31,4 +31,4 @@ If you support pov-based input in your game, you can now retrieve state of d-pad
 
 ## Removal of slider and accelerometer
 
-No platform implemented slider and accelerometer input, that's why these method were removed. If a slider is available, it is mapped on an axis.
+No platform implemented slider and accelerometer input, that's why these methods were removed. If a slider is available, it is mapped on an axis.
