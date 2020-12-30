@@ -21,7 +21,7 @@ All methods of the Controllers class must be executed on the rendering thread, t
 Once you have a `Controller` instance, you can ask it for its current state. A controller can have different components:
 
 * Buttons: this includes your usual ‘X’, ‘Y’ buttons as well as the d-pad on some controllers. A button can be pressed or released.
-* Axes: usually provided via analogue sticks. An axes has a value between -1 and 1, with one being the neutral center position. Note that some platforms and controllers may report some button combinations (d-pad) as axis.
+* Axes: usually provided via analogue sticks. An axes has a value between -1 and 1, with 0 being the neutral center position, 1 being right for horizontal axis, down for vertical axis. Note that some platforms and controllers may report some button combinations (d-pad) as axis or vice versa.
 
 Polling for the state of a specific component is pretty simple:
 
