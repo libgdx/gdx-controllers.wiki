@@ -1,5 +1,5 @@
 ## Compatibility list
-Table bellows shows what versions of LibGDX or other dependencies are needed for gdx-controllers
+Table below shows what versions of LibGDX or other dependencies are needed for gdx-controllers
 
 | gdx-controllers    | LibGDX             | RoboVM  | Jamepad
 | ------------------ | ------------------ | ------- | ---------
