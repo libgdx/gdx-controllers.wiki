@@ -141,3 +141,9 @@ Some controllers can show the player index (like the Wii Remotes or Xbox control
     boolean supportsPlayerIndex();
     int getPlayerIndex();
     void setPlayerIndex(int index);
+
+#### Power level
+
+Some platforms can report a controller's power level and connection status.
+
+    ControllerPowerLevel getPowerLevel()
