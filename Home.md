@@ -13,9 +13,13 @@ for (Controller controller : Controllers.getControllers()) {
 }
 ```
 
-The order of controllers in the Array returned by `Controllers#getControllers()` is usually the order in which the controllers were connected. However, you should not rely on this. See the section on (dis-)connecting devices below.
+The order of controllers in the Array returned by `Controllers.getControllers()` is usually the order in which the controllers were connected. However, you should not rely on this. See the section on (dis-)connecting devices below.
 
 All methods of the Controllers class must be executed on the rendering thread, that is, in any of the methods of ApplicationListener.
+
+## Retrieving the currently used controller
+
+(version 2.2.0+) If you implement a single-player game, you might only be interested in getting the Controller instance the player currently uses. `Controllers.getCurrent()` will return you the `Controller` instance the player is currently using or used most recently. This reference will change when the player switches the controller, and it might be `null` if no controller is available or the player's controller disconnected.
 
 ## Polling Controller State
 Once you have a `Controller` instance, you can ask it for its current state. A controller can have different components:
