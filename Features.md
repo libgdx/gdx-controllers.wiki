@@ -13,7 +13,7 @@ Read and understand the [main documentation page](https://github.com/libgdx/gdx-
 * Power Level not supported
 
 ### Desktop
-* Game controllers have always the same input mapping based on a [mapping file](https://github.com/libgdx/gdx-controllers/blob/master/gdx-controllers-desktop/src/main/resources/gamecontrollerdb.txt). If a game controller can't get mapped, it won't show up. This works on Mac, Windows and Linux. Raspi not tested.
+* Game controllers have always the same input mapping based on a [mapping file](https://github.com/gabomdq/SDL_GameControllerDB). If a game controller can't get mapped, it won't show up. This works on Mac, Windows and Linux. Raspi not tested.
 * L2 and R2 buttons are not reported as buttons, they are mapped on axis 4 and 5. This way, controllers with sliders can be supported without the need to define another mapping.
 * Vibration is supported on Windows and Linux, if connected game controller supports it
 * Player index is supported, but only emulated and won't affect hardware indicators
