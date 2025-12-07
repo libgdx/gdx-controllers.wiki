@@ -86,7 +86,7 @@ So we have two options when dealing with controllers:
 
 ## Use provided standard mapping
 
-You can query the state of Button A independant of the platform and connected controller type with the following code:
+You can query the state of Button A independent of the platform and connected controller type with the following code:
 
      controller.getButton(controller.getMapping().buttonA));
 
